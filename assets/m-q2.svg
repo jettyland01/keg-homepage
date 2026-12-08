@@ -1,6 +1,6 @@
-<svg viewBox="0 0 390 3016" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 390 3112" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="14 모바일 견적 문의 PE방호벽">
-<rect id="배경" width="390" height="3016" fill="#F3EDE5"/>
+<rect id="배경" width="390" height="3112" fill="#F3EDE5"/>
 <g id="헤더">
 <rect x="0.0" y="0.0" width="390.0" height="60.0" fill="#F3EDE5"/>
 <g id="로고">
@@ -191,42 +191,43 @@
 <rect x="20.5" y="2201.5" width="20.0" height="20.0" fill="#F3EDE5" stroke="#282828" stroke-width="1"/>
 <text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="500" letter-spacing="-0.02em"><tspan x="52.0" y="2217.4">개인정보 수집·이용에 동의합니다 (필수)</tspan></text>
 </g>
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="52.0" y="2250.2">이름과 연락처, 입력한 내용과 사진을 견적</tspan><tspan x="52.0" y="2272.6">상담에 이용합니다. 메일 전달 서비스</tspan><tspan x="52.0" y="2295.0">FormSubmit을 거쳐 전송되며, 이곳에 내용이</tspan><tspan x="52.0" y="2317.4">30일간 보관됩니다.</tspan></text>
 <g id="버튼 문의 보내기">
-<rect x="20.0" y="2250.0" width="350.0" height="72.0" fill="#F15534"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="20" font-weight="600" letter-spacing="-0.035em"><tspan x="40.0" y="2293.2">문의 보내기</tspan></text>
-<path d="M334 2286H350M346 2282L350 2286L346 2290" fill="none" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="20.0" y="2346.0" width="350.0" height="72.0" fill="#F15534"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="20" font-weight="600" letter-spacing="-0.035em"><tspan x="40.0" y="2389.2">문의 보내기</tspan></text>
+<path d="M334 2382H350M346 2378L350 2382L346 2386" fill="none" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
 </g>
 <g id="푸터">
-<path d="M0 2386.5L390 2386.5" fill="none" stroke="#8F867C" stroke-width="1" stroke-linejoin="round"/>
+<path d="M0 2482.5L390 2482.5" fill="none" stroke="#8F867C" stroke-width="1" stroke-linejoin="round"/>
 <g id="푸터 로고">
-<rect x="20.0" y="2410.0" width="96.0" height="44.0" fill="#F3EDE5"/>
-<path id="KEG 로고" d="M95.13 2429.49L94.45 2428.98L93.90 2428.68L93.10 2428.38L92.38 2428.23L85.01 2428.22L81.91 2433.71L81.92 2433.78L90.96 2433.80L90.97 2442.38L81.22 2442.37L76.34 2433.66L76.23 2433.55L73.07 2439.21L76.47 2445.30L77.24 2446.30L78.07 2447.03L78.77 2447.44L79.70 2447.79L80.60 2447.94L96.58 2447.96L96.53 2432.07L96.38 2431.37L96.13 2430.77L95.78 2430.20ZM45.16 2414.07L38.90 2414.09L20.02 2447.93L26.34 2447.95L32.59 2436.71L33.08 2437.49L38.95 2447.96L45.22 2447.91L37.86 2434.69L35.75 2431.06ZM25.62 2414.06L20.04 2414.09L20.06 2442.67L25.60 2432.98ZM96.59 2414.06L81.00 2414.05L80.14 2414.16L79.29 2414.40L78.44 2414.80L77.74 2415.29L77.03 2415.99L76.38 2416.90L62.20 2442.35L54.46 2442.36L49.72 2433.80L61.15 2433.78L64.22 2428.22L49.80 2428.19L49.76 2428.14L54.57 2419.62L68.85 2419.62L71.90 2414.05L54.15 2414.06L52.98 2414.26L52.38 2414.46L51.68 2414.80L50.71 2415.51L50.17 2416.11L49.81 2416.64L41.82 2431.07L49.61 2445.01L50.42 2446.15L51.31 2446.98L51.98 2447.39L52.69 2447.69L53.41 2447.88L54.05 2447.95L62.76 2447.95L63.43 2447.88L63.99 2447.74L64.83 2447.39L65.66 2446.84L66.31 2446.20L66.87 2445.41L74.71 2431.25L81.27 2419.60L93.55 2419.62Z" fill="#282828" fill-rule="evenodd"/>
+<rect x="20.0" y="2506.0" width="96.0" height="44.0" fill="#F3EDE5"/>
+<path id="KEG 로고" d="M95.13 2525.49L94.45 2524.98L93.90 2524.68L93.10 2524.38L92.38 2524.23L85.01 2524.22L81.91 2529.71L81.92 2529.78L90.96 2529.80L90.97 2538.38L81.22 2538.37L76.34 2529.66L76.23 2529.55L73.07 2535.21L76.47 2541.30L77.24 2542.30L78.07 2543.03L78.77 2543.44L79.70 2543.79L80.60 2543.94L96.58 2543.96L96.53 2528.07L96.38 2527.37L96.13 2526.77L95.78 2526.20ZM45.16 2510.07L38.90 2510.09L20.02 2543.93L26.34 2543.95L32.59 2532.71L33.08 2533.49L38.95 2543.96L45.22 2543.91L37.86 2530.69L35.75 2527.06ZM25.62 2510.06L20.04 2510.09L20.06 2538.67L25.60 2528.98ZM96.59 2510.06L81.00 2510.05L80.14 2510.16L79.29 2510.40L78.44 2510.80L77.74 2511.29L77.03 2511.99L76.38 2512.90L62.20 2538.35L54.46 2538.36L49.72 2529.80L61.15 2529.78L64.22 2524.22L49.80 2524.19L49.76 2524.14L54.57 2515.62L68.85 2515.62L71.90 2510.05L54.15 2510.06L52.98 2510.26L52.38 2510.46L51.68 2510.80L50.71 2511.51L50.17 2512.11L49.81 2512.64L41.82 2527.07L49.61 2541.01L50.42 2542.15L51.31 2542.98L51.98 2543.39L52.69 2543.69L53.41 2543.88L54.05 2543.95L62.76 2543.95L63.43 2543.88L63.99 2543.74L64.83 2543.39L65.66 2542.84L66.31 2542.20L66.87 2541.41L74.71 2527.25L81.27 2515.60L93.55 2515.62Z" fill="#282828" fill-rule="evenodd"/>
 </g>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="2491.4">고려환경산업</tspan></text>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="2519.6">대표자 김순희</tspan><tspan x="20.0" y="2544.8">사업자등록번호 306-18-14765</tspan><tspan x="20.0" y="2570.0">충남 아산시 신창면 가내길 295 (궁화리)</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="2587.4">고려환경산업</tspan></text>
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="2615.6">대표자 김순희</tspan><tspan x="20.0" y="2640.8">사업자등록번호 306-18-14765</tspan><tspan x="20.0" y="2666.0">충남 아산시 신창면 가내길 295 (궁화리)</tspan></text>
 <g id="전화 링크">
-<rect x="20.0" y="2577.6" width="350.0" height="36.0" fill="#F3EDE5"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2600.8">전화 010-9186-0190</tspan></text>
+<rect x="20.0" y="2673.6" width="350.0" height="36.0" fill="#F3EDE5"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2696.8">전화 010-9186-0190</tspan></text>
 </g>
 <g id="메일 링크">
-<rect x="20.0" y="2613.6" width="350.0" height="36.0" fill="#F3EDE5"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2636.8">이메일 lshmjsh4@naver.com</tspan></text>
+<rect x="20.0" y="2709.6" width="350.0" height="36.0" fill="#F3EDE5"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2732.8">이메일 lshmjsh4@naver.com</tspan></text>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="2667.8">팩스 042-320-0145</tspan></text>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2707.8">개인정보처리방침</tspan></text>
-<path d="M0 2742.1L390 2742.1" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-linejoin="round"/>
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="2763.8">팩스 042-320-0145</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2803.8">개인정보처리방침</tspan></text>
+<path d="M0 2838.1L390 2838.1" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-linejoin="round"/>
 <g id="끊어진 그리드 2">
-<path d="M20.5 2778.5v36M20.5 2828.5v36M20.5 2878.5v36M70.5 2778.5v36M70.5 2828.5v36M70.5 2878.5v36M120.5 2778.5v36M120.5 2828.5v36M120.5 2878.5v36M170.5 2778.5v36M170.5 2828.5v36M170.5 2878.5v36M220.5 2778.5v36M220.5 2828.5v36M220.5 2878.5v36M270.5 2778.5v36M270.5 2828.5v36M270.5 2878.5v36M320.5 2778.5v36M320.5 2828.5v36M320.5 2878.5v36M370.5 2778.5v36M370.5 2828.5v36M370.5 2878.5v36M27.5 2771.5h36M77.5 2771.5h36M127.5 2771.5h36M177.5 2771.5h36M227.5 2771.5h36M277.5 2771.5h36M327.5 2771.5h36M27.5 2821.5h36M77.5 2821.5h36M127.5 2821.5h36M177.5 2821.5h36M227.5 2821.5h36M277.5 2821.5h36M327.5 2821.5h36M27.5 2871.5h36M77.5 2871.5h36M127.5 2871.5h36M177.5 2871.5h36M227.5 2871.5h36M277.5 2871.5h36M327.5 2871.5h36M27.5 2921.5h36M77.5 2921.5h36M127.5 2921.5h36M177.5 2921.5h36M227.5 2921.5h36M277.5 2921.5h36M327.5 2921.5h36" fill="none" stroke="#E6DDD2" stroke-width="1" stroke-linejoin="round"/>
+<path d="M20.5 2874.5v36M20.5 2924.5v36M20.5 2974.5v36M70.5 2874.5v36M70.5 2924.5v36M70.5 2974.5v36M120.5 2874.5v36M120.5 2924.5v36M120.5 2974.5v36M170.5 2874.5v36M170.5 2924.5v36M170.5 2974.5v36M220.5 2874.5v36M220.5 2924.5v36M220.5 2974.5v36M270.5 2874.5v36M270.5 2924.5v36M270.5 2974.5v36M320.5 2874.5v36M320.5 2924.5v36M320.5 2974.5v36M370.5 2874.5v36M370.5 2924.5v36M370.5 2974.5v36M27.5 2867.5h36M77.5 2867.5h36M127.5 2867.5h36M177.5 2867.5h36M227.5 2867.5h36M277.5 2867.5h36M327.5 2867.5h36M27.5 2917.5h36M77.5 2917.5h36M127.5 2917.5h36M177.5 2917.5h36M227.5 2917.5h36M277.5 2917.5h36M327.5 2917.5h36M27.5 2967.5h36M77.5 2967.5h36M127.5 2967.5h36M177.5 2967.5h36M227.5 2967.5h36M277.5 2967.5h36M327.5 2967.5h36M27.5 3017.5h36M77.5 3017.5h36M127.5 3017.5h36M177.5 3017.5h36M227.5 3017.5h36M277.5 3017.5h36M327.5 3017.5h36" fill="none" stroke="#E6DDD2" stroke-width="1" stroke-linejoin="round"/>
 </g>
-<path id="KEG 외곽선 로고" d="M342.5 2839.6L339.7 2837.6L337.5 2836.4L334.3 2835.2L331.5 2834.6L301.9 2834.6L289.5 2856.6L289.5 2856.8L325.7 2856.9L325.8 2891.3L286.7 2891.2L267.2 2856.4L266.7 2855.9L254.1 2878.6L267.7 2903.0L270.8 2907.0L274.1 2909.9L276.9 2911.6L280.7 2913.0L284.3 2913.6L348.3 2913.6L348.1 2850.0L347.5 2847.2L346.5 2844.8L345.1 2842.5ZM142.3 2777.9L117.2 2778.0L41.6 2913.5L66.9 2913.6L91.9 2868.6L93.9 2871.7L117.4 2913.6L142.5 2913.4L113.1 2860.5L104.6 2846.0ZM64 2777.8L41.7 2778.0L41.7 2892.4L63.9 2853.6ZM348.3 2777.8L285.9 2777.8L282.4 2778.2L279 2779.2L275.6 2780.8L272.8 2782.8L269.9 2785.6L267.3 2789.2L210.5 2891.2L179.5 2891.2L160.5 2856.9L206.3 2856.8L218.7 2834.6L160.9 2834.4L160.7 2834.2L180 2800.1L237.2 2800.1L249.4 2777.8L178.3 2777.8L173.6 2778.6L171.2 2779.4L168.4 2780.8L164.5 2783.6L162.3 2786.0L160.9 2788.2L128.9 2846.0L160.1 2901.8L163.3 2906.4L166.9 2909.7L169.6 2911.4L172.5 2912.6L175.3 2913.3L177.9 2913.6L212.8 2913.6L215.5 2913.3L217.7 2912.8L221.1 2911.4L224.4 2909.2L227 2906.6L229.3 2903.4L260.7 2846.7L286.9 2800.0L336.1 2800.1Z" fill="#F3EDE5" fill-rule="evenodd" stroke="#B5A99C" stroke-width="1.1" stroke-linejoin="round"/>
+<path id="KEG 외곽선 로고" d="M342.5 2935.6L339.7 2933.6L337.5 2932.4L334.3 2931.2L331.5 2930.6L301.9 2930.6L289.5 2952.6L289.5 2952.8L325.7 2952.9L325.8 2987.3L286.7 2987.2L267.2 2952.4L266.7 2951.9L254.1 2974.6L267.7 2999.0L270.8 3003.0L274.1 3005.9L276.9 3007.6L280.7 3009.0L284.3 3009.6L348.3 3009.6L348.1 2946.0L347.5 2943.2L346.5 2940.8L345.1 2938.5ZM142.3 2873.9L117.2 2874.0L41.6 3009.5L66.9 3009.6L91.9 2964.6L93.9 2967.7L117.4 3009.6L142.5 3009.4L113.1 2956.5L104.6 2942.0ZM64 2873.8L41.7 2874.0L41.7 2988.4L63.9 2949.6ZM348.3 2873.8L285.9 2873.8L282.4 2874.2L279 2875.2L275.6 2876.8L272.8 2878.8L269.9 2881.6L267.3 2885.2L210.5 2987.2L179.5 2987.2L160.5 2952.9L206.3 2952.8L218.7 2930.6L160.9 2930.4L160.7 2930.2L180 2896.1L237.2 2896.1L249.4 2873.8L178.3 2873.8L173.6 2874.6L171.2 2875.4L168.4 2876.8L164.5 2879.6L162.3 2882.0L160.9 2884.2L128.9 2942.0L160.1 2997.8L163.3 3002.4L166.9 3005.7L169.6 3007.4L172.5 3008.6L175.3 3009.3L177.9 3009.6L212.8 3009.6L215.5 3009.3L217.7 3008.8L221.1 3007.4L224.4 3005.2L227 3002.6L229.3 2999.4L260.7 2942.7L286.9 2896.0L336.1 2896.1Z" fill="#F3EDE5" fill-rule="evenodd" stroke="#B5A99C" stroke-width="1.1" stroke-linejoin="round"/>
 </g>
 <g id="하단 고정 버튼">
-<rect x="0.0" y="2951.6" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="50.6" y="2989.2">전화</tspan></text>
-<rect x="130.0" y="2951.6" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="180.6" y="2989.2">문자</tspan></text>
-<rect x="260.0" y="2951.6" width="130.0" height="64.0" fill="#F15534" stroke="#D2C9BE" stroke-width="1"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="294.1" y="2989.2">견적 문의</tspan></text>
+<rect x="0.0" y="3047.6" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="50.6" y="3085.2">전화</tspan></text>
+<rect x="130.0" y="3047.6" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="180.6" y="3085.2">문자</tspan></text>
+<rect x="260.0" y="3047.6" width="130.0" height="64.0" fill="#F15534" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="294.1" y="3085.2">견적 문의</tspan></text>
 </g>
 </g>
 </svg>
