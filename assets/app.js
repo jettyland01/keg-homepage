@@ -110,13 +110,16 @@ function quote(q){const pg=stage.querySelector('svg.page'),PH=pg.viewBox.baseVal
  $('[id^="사진칸"]').forEach((g,n)=>{if(ph[n])show(g,n);act(g,()=>{const i=document.createElement('input');i.type='file';i.accept='image/*';i.onchange=()=>{const f=i.files[0];if(!f)return;if(ph[n])URL.revokeObjectURL(ph[n].u);ph[n]={f,u:URL.createObjectURL(f),n:g.id.slice(4)};show(g,n);calm||openUp(g)()};i.click()},'button',g.id.slice(4)+' 사진 추가')});
  const b=id('버튼 문의 보내기'),bt=b.querySelector('tspan')||b.querySelector('text');let sending=false;soft(b);act(b,async()=>{if(sending)return;const need=(n,t)=>{if((keep[n]||'').trim())return false;say(t);$('.fld').find(i=>i.getAttribute('aria-label')===n)?.focus();return true};
   if(etc&&need('자재 이름','자재 이름을 적어주세요.'))return;if(need('이름 또는 업체명','이름 또는 업체명을 적어주세요.')||need('연락처','연락처를 적어주세요.'))return;if(!st.ok)return say('개인정보 수집·이용에 동의해 주세요.');
-  const F=new FormData(),put=(k,v)=>F.append(k,v);put('_subject',`[견적 문의] ${st.문의} ${item} - ${keep['이름 또는 업체명'].trim()}`);put('_template','table');put('_captcha','false');put('_honey','');put('문의',st.문의);put('품목',item);if(cur==='q1'){put('종류',st.종류);put('호칭',st.호칭)}$('.fld').forEach(i=>i.value.trim()&&put(i.getAttribute('aria-label'),i.value.trim()));
-  sending=true;bt.textContent='보내는 중';b.setAttribute('aria-busy',true);let ok=false,msg='';
-  try{for(const n in ph){const x=await shrink(ph[n].f);put('photo'+(+n+1),x,`photo${+n+1}.${x.type==='image/jpeg'?'jpg':(ph[n].f.name.split('.').pop()||'img')}`)}
-   const r=await fetch('https://formsubmit.co/ajax/lshmjsh4@naver.com',{method:'POST',headers:{Accept:'application/json'},body:F}),a=await r.json().catch(()=>({}));msg=String(a.message||'');ok=r.ok&&String(a.success)==='true'}catch(e){}
-  sending=false;b.removeAttribute('aria-busy');bt.textContent='문의 보내기';
-  if(ok){for(const n in ph)URL.revokeObjectURL(ph[n].u);for(const n in keep)delete keep[n];say('문의를 보냈습니다. 확인한 뒤 연락드리겠습니다.',6000);if(id('버튼 문의 보내기')===b)mount(cur)}
-  else say(/activat/i.test(msg)?'아직 메일 수신 승인 전입니다. 010-9186-0190으로 전화 주세요.':'문의를 보내지 못했습니다. 다시 시도하거나 010-9186-0190으로 전화 주세요.',7000)},'button');paintSel();st.draw=cur==='q1'?'qB600':'';sum()}
+  const L=[['문의',st.문의],['품목',item]];if(cur==='q1')L.push(['종류',st.종류],['호칭',st.호칭]);$('.fld').forEach(i=>i.value.trim()&&L.push([i.getAttribute('aria-label'),i.value.trim()]));const sj=`[견적 문의] ${st.문의} ${item} - ${keep['이름 또는 업체명'].trim()}`;
+  sending=true;bt.textContent='보내는 중';b.setAttribute('aria-busy',true);let ok=false;const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),window.SEND?45000:20000);
+  try{const pic=[];for(const n in ph)pic.push(await shrink(ph[n].f));let o;
+   if(window.SEND)o=[window.SEND,{method:'POST',body:JSON.stringify({rows:L,photos:await Promise.all(pic.filter(x=>x.type==='image/jpeg').map(b64))})}];
+   else{const F=new FormData();[['_subject',sj],['_template','table'],['_captcha','false'],['_honey',''],...L].forEach(a=>F.append(...a));pic.forEach((x,n)=>F.append('photo'+(n+1),x,`photo${n+1}.jpg`));o=['https://formsubmit.co/ajax/lshmjsh40@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:F}]}
+   const r=await fetch(o[0],{...o[1],signal:ac.signal}),a=await r.json();ok=r.ok&&String(a.success)==='true'}catch(e){}
+  clearTimeout(tm);sending=false;b.removeAttribute('aria-busy');bt.textContent='문의 보내기';
+  if(ok){for(const n in ph)URL.revokeObjectURL(ph[n].u);for(const n in keep)delete keep[n];say('문의를 보냈습니다. 확인한 뒤 연락드리겠습니다.',6000);if(id('버튼 문의 보내기')===b)mount(cur);return}
+  say('문의를 보내지 못했습니다. 010-9186-0190으로 전화나 문자 주세요.',8000)},'button');paintSel();st.draw=cur==='q1'?'qB600':'';sum()}
+const b64=x=>new Promise((y,n)=>{const r=new FileReader();r.onload=()=>y(r.result.split(',')[1]);r.onerror=n;r.readAsDataURL(x)});
 /* 휴대폰 사진은 용량이 커서 긴 변 1600px로 줄여 보냄 */
 async function shrink(f){try{const i=await createImageBitmap(f),k=Math.min(1,1600/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(b=>r(b||f),'image/jpeg',.82))}catch(e){return f}}
 let uid=0,st_;function say(t,ms=2800){const e=document.getElementById('say');e.textContent=t;e.className='on';clearTimeout(st_);st_=setTimeout(()=>e.className='',ms)}
