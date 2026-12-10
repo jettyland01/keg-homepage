@@ -1,6 +1,6 @@
-<svg viewBox="0 0 390 5897" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 390 6274" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="11 모바일 메인">
-<rect id="배경" width="390" height="5897" fill="#F3EDE5"/>
+<rect id="배경" width="390" height="6274" fill="#F3EDE5"/>
 <g id="헤더">
 <rect x="0.0" y="0.0" width="390.0" height="60.0" fill="#F3EDE5"/>
 <g id="로고">
@@ -770,91 +770,185 @@
 </g>
 <path d="M20 4707.5L370 4707.5" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-linejoin="round"/>
 </g>
-<g id="기타 품목">
+<g id="주요 거래처">
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="4782.1">함께한 건설사</tspan></text>
 <g id="흐르는 글자">
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="0.0" y="4785.3">이중벽관</tspan></text>
-<path d="M112.12 4776H126.12M119.12 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="147.1" y="4785.3">맨홀</tspan></text>
-<path d="M209.68 4776H223.68M216.68 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="244.7" y="4785.3">측구</tspan></text>
-<path d="M307.24 4776H321.24M314.24 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="342.2" y="4785.3">집수정</tspan></text>
-<path d="M429.58000000000004 4776H443.58000000000004M436.58000000000004 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="464.6" y="4785.3">PE드럼</tspan></text>
-<path d="M560.1231250000001 4776H574.1231250000001M567.1231250000001 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="595.1" y="4785.3">라바콘</tspan></text>
-<path d="M682.4631250000001 4776H696.4631250000001M689.4631250000001 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="717.5" y="4785.3">콘크리트 방호벽</tspan></text>
-<path d="M910.7831250000002 4776H924.7831250000002M917.7831250000002 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="945.8" y="4785.3">안내 표지판</tspan></text>
-<path d="M1089.5431250000001 4776H1103.5431250000001M1096.5431250000001 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1124.5" y="4785.3">이중벽관</tspan></text>
-<path d="M1236.663125 4776H1250.663125M1243.663125 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1271.7" y="4785.3">맨홀</tspan></text>
-<path d="M1334.223125 4776H1348.223125M1341.223125 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1369.2" y="4785.3">측구</tspan></text>
-<path d="M1431.783125 4776H1445.783125M1438.783125 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1466.8" y="4785.3">집수정</tspan></text>
-<path d="M1554.1231249999998 4776H1568.1231249999998M1561.1231249999998 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1589.1" y="4785.3">PE드럼</tspan></text>
-<path d="M1684.6662499999998 4776H1698.6662499999998M1691.6662499999998 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1719.7" y="4785.3">라바콘</tspan></text>
-<path d="M1807.0062499999997 4776H1821.0062499999997M1814.0062499999997 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="1842.0" y="4785.3">콘크리트 방호벽</tspan></text>
-<path d="M2035.3262499999996 4776H2049.3262499999996M2042.3262499999996 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="28" font-weight="500" letter-spacing="-0.035em"><tspan x="2070.3" y="4785.3">안내 표지판</tspan></text>
-<path d="M2214.0862499999994 4776H2228.0862499999994M2221.0862499999994 4769V4783" fill="none" stroke="#F15534" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="0.5" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="28.0" y="4841.2">흥화산업</tspan></text>
+<path d="M5 4809H11M8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M109.8 4809H115.8M112.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M5 4865H11M8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M109.8 4865H115.8M112.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="131.3" y="4801.5" width="88.4" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="158.8" y="4841.2">한화</tspan></text>
+<path d="M135.8 4809H141.8M138.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M208.20000000000002 4809H214.20000000000002M211.20000000000002 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M135.8 4865H141.8M138.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M208.20000000000002 4865H214.20000000000002M211.20000000000002 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="229.7" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="257.2" y="4841.2">호반건설</tspan></text>
+<path d="M234.20000000000002 4809H240.20000000000002M237.20000000000002 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M339.0 4809H345.0M342.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M234.20000000000002 4865H240.20000000000002M237.20000000000002 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M339.0 4865H345.0M342.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="360.5" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="388.0" y="4841.2">계룡건설</tspan></text>
+<path d="M365.0 4809H371.0M368.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M469.8 4809H475.8M472.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M365.0 4865H371.0M368.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M469.8 4865H475.8M472.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="491.3" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="518.8" y="4841.2">성보건설</tspan></text>
+<path d="M495.8 4809H501.8M498.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M600.6 4809H606.6M603.6 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M495.8 4865H501.8M498.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M600.6 4865H606.6M603.6 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="622.1" y="4801.5" width="153.2" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="649.6" y="4841.2">선진산업개발</tspan></text>
+<path d="M626.6 4809H632.6M629.6 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M763.8 4809H769.8M766.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M626.6 4865H632.6M629.6 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M763.8 4865H769.8M766.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="785.3" y="4801.5" width="153.2" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="812.8" y="4841.2">벽산종합건설</tspan></text>
+<path d="M789.8 4809H795.8M792.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M927.0 4809H933.0M930.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M789.8 4865H795.8M792.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M927.0 4865H933.0M930.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="948.5" y="4801.5" width="153.2" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="976.0" y="4841.2">가진산업개발</tspan></text>
+<path d="M953.0 4809H959.0M956.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1090.2 4809H1096.2M1093.2 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M953.0 4865H959.0M956.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1090.2 4865H1096.2M1093.2 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1111.7" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1139.2" y="4841.2">엘지건설</tspan></text>
+<path d="M1116.2 4809H1122.2M1119.2 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1221.0 4809H1227.0M1224.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1116.2 4865H1122.2M1119.2 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1221.0 4865H1227.0M1224.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1242.5" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1270.0" y="4841.2">흥화산업</tspan></text>
+<path d="M1247.0 4809H1253.0M1250.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1351.8 4809H1357.8M1354.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1247.0 4865H1253.0M1250.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1351.8 4865H1357.8M1354.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1373.3" y="4801.5" width="88.4" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1400.8" y="4841.2">한화</tspan></text>
+<path d="M1377.8 4809H1383.8M1380.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1450.2 4809H1456.2M1453.2 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1377.8 4865H1383.8M1380.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1450.2 4865H1456.2M1453.2 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1471.7" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1499.2" y="4841.2">호반건설</tspan></text>
+<path d="M1476.2 4809H1482.2M1479.2 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1581.0 4809H1587.0M1584.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1476.2 4865H1482.2M1479.2 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1581.0 4865H1587.0M1584.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1602.5" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1630.0" y="4841.2">계룡건설</tspan></text>
+<path d="M1607.0 4809H1613.0M1610.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1711.8 4809H1717.8M1714.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1607.0 4865H1613.0M1610.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1711.8 4865H1717.8M1714.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1733.3" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1760.8" y="4841.2">성보건설</tspan></text>
+<path d="M1737.8 4809H1743.8M1740.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1842.6 4809H1848.6M1845.6 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1737.8 4865H1743.8M1740.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1842.6 4865H1848.6M1845.6 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="1864.1" y="4801.5" width="153.2" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="1891.6" y="4841.2">선진산업개발</tspan></text>
+<path d="M1868.6 4809H1874.6M1871.6 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2005.8 4809H2011.8M2008.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M1868.6 4865H1874.6M1871.6 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2005.8 4865H2011.8M2008.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="2027.3" y="4801.5" width="153.2" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="2054.8" y="4841.2">벽산종합건설</tspan></text>
+<path d="M2031.8 4809H2037.8M2034.8 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2169.0 4809H2175.0M2172.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2031.8 4865H2037.8M2034.8 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2169.0 4865H2175.0M2172.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="2190.5" y="4801.5" width="153.2" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="2218.0" y="4841.2">가진산업개발</tspan></text>
+<path d="M2195.0 4809H2201.0M2198.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2332.2 4809H2338.2M2335.2 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2195.0 4865H2201.0M2198.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2332.2 4865H2338.2M2335.2 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="2353.7" y="4801.5" width="120.8" height="72.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="2381.2" y="4841.2">엘지건설</tspan></text>
+<path d="M2358.2 4809H2364.2M2361.2 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2463.0 4809H2469.0M2466.0 4806V4812" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2358.2 4865H2364.2M2361.2 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M2463.0 4865H2469.0M2466.0 4862V4868" fill="none" stroke="#8F867C" stroke-width="0.8" stroke-linejoin="round"/>
 </g>
 </g>
 <g id="상담 안내">
-<path d="M65 5267A130 130 0 0 1 325 5267" fill="none" stroke="#8F867C" stroke-width="1" stroke-linejoin="round"/>
-<path d="M27 5267A168 168 0 0 1 363 5267" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-dasharray="6 5" stroke-linejoin="round"/>
-<path d="M-11 5267A206 206 0 0 1 401 5267" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-linejoin="round"/>
-<path d="M-49 5267A244 244 0 0 1 439 5267" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-dasharray="6 5" stroke-linejoin="round"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="34" font-weight="600" letter-spacing="-0.045em"><tspan x="20.0" y="4898.5">자재 사진과 수량을</tspan><tspan x="20.0" y="4941.0">보내주세요</tspan></text>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="4980.8">검토한 뒤 매입 또는 공급 조건을 안내해 드립니다.</tspan></text>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5040.1">전화 상담</tspan></text>
-<g id="전화 링크">
-<rect x="20.0" y="5043.0" width="240.0" height="44.0" fill="#F3EDE5"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="24" font-weight="600" letter-spacing="-0.035em"><tspan x="20.0" y="5074.8">010-9186-0190</tspan></text>
-</g>
+<rect id="상담 배경" x="0" y="4921.0" width="390" height="682.9" fill="#282828"/>
+<path d="M5 4931H15M10 4926V4936" fill="none" stroke="#6B6B6B" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M375 4931H385M380 4926V4936" fill="none" stroke="#6B6B6B" stroke-width="0.8" stroke-linejoin="round"/>
+<text fill="#F15534" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="4976.1">견적 문의</tspan></text>
+<text fill="#FBF8F4" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="30" font-weight="600" letter-spacing="-0.045em"><tspan x="20.0" y="5016.6">자재 사진과 수량을</tspan><tspan x="20.0" y="5054.1">보내주세요</tspan></text>
+<text fill="#B5A99C" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="5093.8">검토한 뒤 매입 또는 공급 조건을 안내해 드립니다.</tspan></text>
+<path d="M20 5129.25L370 5129.25" fill="none" stroke="#3A3A3A" stroke-width="1" stroke-linejoin="round"/>
+<rect x="20.0" y="5150.8" width="24.0" height="18.0" fill="#F15534"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="IBM Plex Mono" font-size="10" font-weight="500"><tspan x="26.0" y="5163.4">01</tspan></text>
+<text fill="#FBF8F4" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="60.0" y="5165.6">사진 찍기</tspan></text>
+<text fill="#B5A99C" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="60.0" y="5193.0">자재 전체와 상태, 표기가 잘 보이게 촬영해 주세요.</tspan></text>
+<path d="M20 5219.65L370 5219.65" fill="none" stroke="#3A3A3A" stroke-width="1" stroke-linejoin="round"/>
+<rect x="20.0" y="5241.1" width="24.0" height="18.0" fill="#F15534"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="IBM Plex Mono" font-size="10" font-weight="500"><tspan x="26.0" y="5253.8">02</tspan></text>
+<text fill="#FBF8F4" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="60.0" y="5256.0">보내기</tspan></text>
+<text fill="#B5A99C" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="60.0" y="5283.4">견적 문의에 사진과 수량, 현장 위치를 남겨주세요.</tspan></text>
+<path d="M20 5310.049999999999L370 5310.049999999999" fill="none" stroke="#3A3A3A" stroke-width="1" stroke-linejoin="round"/>
+<rect x="20.0" y="5331.5" width="24.0" height="18.0" fill="#F15534"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="IBM Plex Mono" font-size="10" font-weight="500"><tspan x="26.0" y="5344.1">03</tspan></text>
+<text fill="#FBF8F4" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="60.0" y="5346.4">조건 안내</tspan></text>
+<text fill="#B5A99C" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="60.0" y="5373.8">검토한 뒤 매입 또는 공급 조건을 연락드립니다.</tspan></text>
+<path d="M20 5400.449999999999L370 5400.449999999999" fill="none" stroke="#3A3A3A" stroke-width="1" stroke-linejoin="round"/>
 <g id="버튼 견적 문의">
-<rect x="113.0" y="5175.0" width="164.0" height="92.0" fill="#F15534"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="20" font-weight="600" letter-spacing="-0.035em"><tspan x="129.0" y="5210.2">견적 문의</tspan></text>
-<path d="M245 5247H261M257 5243L261 5247L257 5251" fill="none" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="20.0" y="5423.9" width="350.0" height="72.0" fill="#F15534"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="19" font-weight="600" letter-spacing="-0.035em"><tspan x="40.0" y="5460.0">견적 문의하기</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="400" letter-spacing="-0.02em"><tspan x="40.0" y="5481.0">사진과 수량을 올리는 양식</tspan></text>
+<path d="M334 5459.949999999999H350M346 5455.949999999999L350 5459.949999999999L346 5463.949999999999" fill="none" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
+</g>
+<g id="전화 링크">
+<rect x="20.5" y="5508.4" width="349.0" height="60.0" fill="#282828" stroke="#3A3A3A" stroke-width="1"/>
+<text fill="#B5A99C" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="12" font-weight="500" letter-spacing="-0.02em"><tspan x="40.0" y="5529.9">전화 상담</tspan></text>
+<text fill="#FBF8F4" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="20" font-weight="600" letter-spacing="-0.035em"><tspan x="40.0" y="5559.1">010-9186-0190</tspan></text>
 </g>
 </g>
 <g id="푸터">
-<path d="M0 5267.5L390 5267.5" fill="none" stroke="#8F867C" stroke-width="1" stroke-linejoin="round"/>
+<path d="M0 5644.449999999999L390 5644.449999999999" fill="none" stroke="#8F867C" stroke-width="1" stroke-linejoin="round"/>
 <g id="푸터 로고">
-<rect x="20.0" y="5291.0" width="96.0" height="44.0" fill="#F3EDE5"/>
-<path id="KEG 로고" d="M95.13 5310.49L94.45 5309.98L93.90 5309.68L93.10 5309.38L92.38 5309.23L85.01 5309.22L81.91 5314.71L81.92 5314.78L90.96 5314.80L90.97 5323.38L81.22 5323.37L76.34 5314.66L76.23 5314.55L73.07 5320.21L76.47 5326.30L77.24 5327.30L78.07 5328.03L78.77 5328.44L79.70 5328.79L80.60 5328.94L96.58 5328.96L96.53 5313.07L96.38 5312.37L96.13 5311.77L95.78 5311.20ZM45.16 5295.07L38.90 5295.09L20.02 5328.93L26.34 5328.95L32.59 5317.71L33.08 5318.49L38.95 5328.96L45.22 5328.91L37.86 5315.69L35.75 5312.06ZM25.62 5295.06L20.04 5295.09L20.06 5323.67L25.60 5313.98ZM96.59 5295.06L81.00 5295.05L80.14 5295.16L79.29 5295.40L78.44 5295.80L77.74 5296.29L77.03 5296.99L76.38 5297.90L62.20 5323.35L54.46 5323.36L49.72 5314.80L61.15 5314.78L64.22 5309.22L49.80 5309.19L49.76 5309.14L54.57 5300.62L68.85 5300.62L71.90 5295.05L54.15 5295.06L52.98 5295.26L52.38 5295.46L51.68 5295.80L50.71 5296.51L50.17 5297.11L49.81 5297.64L41.82 5312.07L49.61 5326.01L50.42 5327.15L51.31 5327.98L51.98 5328.39L52.69 5328.69L53.41 5328.88L54.05 5328.95L62.76 5328.95L63.43 5328.88L63.99 5328.74L64.83 5328.39L65.66 5327.84L66.31 5327.20L66.87 5326.41L74.71 5312.25L81.27 5300.60L93.55 5300.62Z" fill="#282828" fill-rule="evenodd"/>
+<rect x="20.0" y="5667.9" width="96.0" height="44.0" fill="#F3EDE5"/>
+<path id="KEG 로고" d="M95.13 5687.44L94.45 5686.93L93.90 5686.63L93.10 5686.33L92.38 5686.18L85.01 5686.17L81.91 5691.66L81.92 5691.73L90.96 5691.75L90.97 5700.33L81.22 5700.32L76.34 5691.61L76.23 5691.50L73.07 5697.16L76.47 5703.25L77.24 5704.25L78.07 5704.98L78.77 5705.39L79.70 5705.74L80.60 5705.89L96.58 5705.91L96.53 5690.02L96.38 5689.32L96.13 5688.72L95.78 5688.15ZM45.16 5672.02L38.90 5672.04L20.02 5705.88L26.34 5705.90L32.59 5694.66L33.08 5695.44L38.95 5705.91L45.22 5705.86L37.86 5692.64L35.75 5689.01ZM25.62 5672.01L20.04 5672.04L20.06 5700.62L25.60 5690.93ZM96.59 5672.01L81.00 5672.00L80.14 5672.11L79.29 5672.35L78.44 5672.75L77.74 5673.24L77.03 5673.94L76.38 5674.85L62.20 5700.30L54.46 5700.31L49.72 5691.75L61.15 5691.73L64.22 5686.17L49.80 5686.14L49.76 5686.09L54.57 5677.57L68.85 5677.57L71.90 5672.00L54.15 5672.01L52.98 5672.21L52.38 5672.41L51.68 5672.75L50.71 5673.46L50.17 5674.06L49.81 5674.59L41.82 5689.02L49.61 5702.96L50.42 5704.10L51.31 5704.93L51.98 5705.34L52.69 5705.64L53.41 5705.83L54.05 5705.90L62.76 5705.90L63.43 5705.83L63.99 5705.69L64.83 5705.34L65.66 5704.79L66.31 5704.15L66.87 5703.36L74.71 5689.20L81.27 5677.55L93.55 5677.57Z" fill="#282828" fill-rule="evenodd"/>
 </g>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="5372.4">고려환경산업</tspan></text>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="5400.6">대표자 김순희</tspan><tspan x="20.0" y="5425.8">사업자등록번호 306-18-14765</tspan><tspan x="20.0" y="5451.0">충남 아산시 신창면 가내길 295 (궁화리)</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="15" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="5749.3">고려환경산업</tspan></text>
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="5777.6">대표자 김순희</tspan><tspan x="20.0" y="5802.8">사업자등록번호 306-18-14765</tspan><tspan x="20.0" y="5828.0">충남 아산시 신창면 가내길 295 (궁화리)</tspan></text>
 <g id="전화 링크 2">
-<rect x="20.0" y="5458.6" width="350.0" height="36.0" fill="#F3EDE5"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5481.8">전화 010-9186-0190</tspan></text>
+<rect x="20.0" y="5835.5" width="350.0" height="36.0" fill="#F3EDE5"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5858.8">전화 010-9186-0190</tspan></text>
 </g>
 <g id="메일 링크">
-<rect x="20.0" y="5494.6" width="350.0" height="36.0" fill="#F3EDE5"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5517.8">이메일 lshmjsh4@naver.com</tspan></text>
+<rect x="20.0" y="5871.5" width="350.0" height="36.0" fill="#F3EDE5"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5894.8">이메일 lshmjsh4@naver.com</tspan></text>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="5548.8">팩스 042-320-0145</tspan></text>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5588.8">개인정보처리방침</tspan></text>
-<path d="M0 5623.1L390 5623.1" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-linejoin="round"/>
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="400" letter-spacing="-0.02em"><tspan x="20.0" y="5925.8">팩스 042-320-0145</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="5965.8">개인정보처리방침</tspan></text>
+<path d="M0 6000.049999999999L390 6000.049999999999" fill="none" stroke="#D2C9BE" stroke-width="1" stroke-linejoin="round"/>
 <g id="끊어진 그리드 4">
-<path d="M20.5 5659.5v36M20.5 5709.5v36M20.5 5759.5v36M70.5 5659.5v36M70.5 5709.5v36M70.5 5759.5v36M120.5 5659.5v36M120.5 5709.5v36M120.5 5759.5v36M170.5 5659.5v36M170.5 5709.5v36M170.5 5759.5v36M220.5 5659.5v36M220.5 5709.5v36M220.5 5759.5v36M270.5 5659.5v36M270.5 5709.5v36M270.5 5759.5v36M320.5 5659.5v36M320.5 5709.5v36M320.5 5759.5v36M370.5 5659.5v36M370.5 5709.5v36M370.5 5759.5v36M27.5 5652.5h36M77.5 5652.5h36M127.5 5652.5h36M177.5 5652.5h36M227.5 5652.5h36M277.5 5652.5h36M327.5 5652.5h36M27.5 5702.5h36M77.5 5702.5h36M127.5 5702.5h36M177.5 5702.5h36M227.5 5702.5h36M277.5 5702.5h36M327.5 5702.5h36M27.5 5752.5h36M77.5 5752.5h36M127.5 5752.5h36M177.5 5752.5h36M227.5 5752.5h36M277.5 5752.5h36M327.5 5752.5h36M27.5 5802.5h36M77.5 5802.5h36M127.5 5802.5h36M177.5 5802.5h36M227.5 5802.5h36M277.5 5802.5h36M327.5 5802.5h36" fill="none" stroke="#E6DDD2" stroke-width="1" stroke-linejoin="round"/>
+<path d="M20.5 6036.5v36M20.5 6086.5v36M20.5 6136.5v36M70.5 6036.5v36M70.5 6086.5v36M70.5 6136.5v36M120.5 6036.5v36M120.5 6086.5v36M120.5 6136.5v36M170.5 6036.5v36M170.5 6086.5v36M170.5 6136.5v36M220.5 6036.5v36M220.5 6086.5v36M220.5 6136.5v36M270.5 6036.5v36M270.5 6086.5v36M270.5 6136.5v36M320.5 6036.5v36M320.5 6086.5v36M320.5 6136.5v36M370.5 6036.5v36M370.5 6086.5v36M370.5 6136.5v36M27.5 6029.5h36M77.5 6029.5h36M127.5 6029.5h36M177.5 6029.5h36M227.5 6029.5h36M277.5 6029.5h36M327.5 6029.5h36M27.5 6079.5h36M77.5 6079.5h36M127.5 6079.5h36M177.5 6079.5h36M227.5 6079.5h36M277.5 6079.5h36M327.5 6079.5h36M27.5 6129.5h36M77.5 6129.5h36M127.5 6129.5h36M177.5 6129.5h36M227.5 6129.5h36M277.5 6129.5h36M327.5 6129.5h36M27.5 6179.5h36M77.5 6179.5h36M127.5 6179.5h36M177.5 6179.5h36M227.5 6179.5h36M277.5 6179.5h36M327.5 6179.5h36" fill="none" stroke="#E6DDD2" stroke-width="1" stroke-linejoin="round"/>
 </g>
-<path id="KEG 외곽선 로고" d="M342.5 5720.6L339.7 5718.6L337.5 5717.4L334.3 5716.2L331.5 5715.6L301.9 5715.6L289.5 5737.6L289.5 5737.8L325.7 5737.9L325.8 5772.3L286.7 5772.2L267.2 5737.4L266.7 5736.9L254.1 5759.6L267.7 5784.0L270.8 5788.0L274.1 5790.9L276.9 5792.6L280.7 5794.0L284.3 5794.6L348.3 5794.6L348.1 5731.0L347.5 5728.2L346.5 5725.8L345.1 5723.5ZM142.3 5658.9L117.2 5659.0L41.6 5794.5L66.9 5794.6L91.9 5749.6L93.9 5752.7L117.4 5794.6L142.5 5794.4L113.1 5741.5L104.6 5727.0ZM64 5658.8L41.7 5659.0L41.7 5773.4L63.9 5734.6ZM348.3 5658.8L285.9 5658.8L282.4 5659.2L279 5660.2L275.6 5661.8L272.8 5663.8L269.9 5666.6L267.3 5670.2L210.5 5772.2L179.5 5772.2L160.5 5737.9L206.3 5737.8L218.7 5715.6L160.9 5715.4L160.7 5715.2L180 5681.1L237.2 5681.1L249.4 5658.8L178.3 5658.8L173.6 5659.6L171.2 5660.4L168.4 5661.8L164.5 5664.6L162.3 5667.0L160.9 5669.2L128.9 5727.0L160.1 5782.8L163.3 5787.4L166.9 5790.7L169.6 5792.4L172.5 5793.6L175.3 5794.3L177.9 5794.6L212.8 5794.6L215.5 5794.3L217.7 5793.8L221.1 5792.4L224.4 5790.2L227 5787.6L229.3 5784.4L260.7 5727.7L286.9 5681.0L336.1 5681.1Z" fill="#F3EDE5" fill-rule="evenodd" stroke="#B5A99C" stroke-width="1.1" stroke-linejoin="round"/>
+<path id="KEG 외곽선 로고" d="M342.5 6097.6L339.7 6095.5L337.5 6094.3L334.3 6093.1L331.5 6092.5L301.9 6092.5L289.5 6114.5L289.5 6114.8L325.7 6114.8L325.8 6149.2L286.7 6149.2L267.2 6114.3L266.7 6113.8L254.1 6136.5L267.7 6160.9L270.8 6164.9L274.1 6167.8L276.9 6169.5L280.7 6170.9L284.3 6171.5L348.3 6171.6L348.1 6107.9L347.5 6105.1L346.5 6102.7L345.1 6100.4ZM142.3 6035.8L117.2 6035.9L41.6 6171.4L66.9 6171.5L91.9 6126.5L93.9 6129.6L117.4 6171.6L142.5 6171.4L113.1 6118.4L104.6 6103.9ZM64 6035.8L41.7 6035.9L41.7 6150.4L63.9 6111.6ZM348.3 6035.8L285.9 6035.7L282.4 6036.2L279 6037.1L275.6 6038.7L272.8 6040.7L269.9 6043.5L267.3 6047.1L210.5 6149.1L179.5 6149.1L160.5 6114.8L206.3 6114.8L218.7 6092.5L160.9 6092.4L160.7 6092.2L180 6058.0L237.2 6058.0L249.4 6035.7L178.3 6035.8L173.6 6036.6L171.2 6037.4L168.4 6038.7L164.5 6041.6L162.3 6044.0L160.9 6046.1L128.9 6103.9L160.1 6159.8L163.3 6164.3L166.9 6167.6L169.6 6169.3L172.5 6170.5L175.3 6171.2L177.9 6171.5L212.8 6171.5L215.5 6171.2L217.7 6170.7L221.1 6169.3L224.4 6167.1L227 6164.5L229.3 6161.4L260.7 6104.6L286.9 6058.0L336.1 6058.0Z" fill="#F3EDE5" fill-rule="evenodd" stroke="#B5A99C" stroke-width="1.1" stroke-linejoin="round"/>
 </g>
 <g id="하단 고정 버튼">
-<rect x="0.0" y="5832.6" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="50.6" y="5870.2">전화</tspan></text>
-<rect x="130.0" y="5832.6" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="180.6" y="5870.2">문자</tspan></text>
-<rect x="260.0" y="5832.6" width="130.0" height="64.0" fill="#F15534" stroke="#D2C9BE" stroke-width="1"/>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="294.1" y="5870.2">견적 문의</tspan></text>
+<rect x="0.0" y="6209.5" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="50.6" y="6247.1">전화</tspan></text>
+<rect x="130.0" y="6209.5" width="130.0" height="64.0" fill="#F3EDE5" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="180.6" y="6247.1">문자</tspan></text>
+<rect x="260.0" y="6209.5" width="130.0" height="64.0" fill="#F15534" stroke="#D2C9BE" stroke-width="1"/>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="294.1" y="6247.1">견적 문의</tspan></text>
 </g>
 </g>
 </svg>
