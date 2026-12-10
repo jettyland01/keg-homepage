@@ -288,9 +288,11 @@
 </g>
 </g>
 <g id="야적장과 장비">
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="34" font-weight="600" letter-spacing="-0.045em"><tspan x="20.0" y="1673.4">야적장과 장비</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="34" font-weight="600" letter-spacing="-0.045em"><tspan x="20.0" y="1673.4">야적장</tspan></text>
 <g id="사진 자리 야적장">
 <rect x="0.5" y="1710.5" width="389.0" height="250.0" fill="#EBE2D7" stroke="#D2C9BE" stroke-width="1"/>
+<image href="/assets/m-yard-1.jpg" x="0" y="1710" width="389" height="250" preserveAspectRatio="xMidYMid slice"><title>고려환경산업 야적장 사진</title></image>
+<rect x="0.5" y="1710.5" width="388.0" height="249.0" fill="none" stroke="#282828" stroke-width="0.6"/>
 <g id="눈금 테두리 2">
 <path d="M23.5 1718v5M23.5 1948v5M30.5 1718v5M30.5 1948v5M37.5 1718v5M37.5 1948v5M44.5 1718v5M44.5 1948v5M51.5 1718v5M51.5 1948v5M58.5 1718v5M58.5 1948v5M65.5 1718v5M65.5 1948v5M72.5 1718v5M72.5 1948v5M79.5 1718v5M79.5 1948v5M86.5 1718v5M86.5 1948v5M93.5 1718v5M93.5 1948v5M100.5 1718v5M100.5 1948v5M107.5 1718v5M107.5 1948v5M114.5 1718v5M114.5 1948v5M121.5 1718v5M121.5 1948v5M128.5 1718v5M128.5 1948v5M135.5 1718v5M135.5 1948v5M142.5 1718v5M142.5 1948v5M149.5 1718v5M149.5 1948v5M156.5 1718v5M156.5 1948v5M163.5 1718v5M163.5 1948v5M170.5 1718v5M170.5 1948v5M177.5 1718v5M177.5 1948v5M184.5 1718v5M184.5 1948v5M191.5 1718v5M191.5 1948v5M198.5 1718v5M198.5 1948v5M205.5 1718v5M205.5 1948v5M212.5 1718v5M212.5 1948v5M219.5 1718v5M219.5 1948v5M226.5 1718v5M226.5 1948v5M233.5 1718v5M233.5 1948v5M240.5 1718v5M240.5 1948v5M247.5 1718v5M247.5 1948v5M254.5 1718v5M254.5 1948v5M261.5 1718v5M261.5 1948v5M268.5 1718v5M268.5 1948v5M275.5 1718v5M275.5 1948v5M282.5 1718v5M282.5 1948v5M289.5 1718v5M289.5 1948v5M296.5 1718v5M296.5 1948v5M303.5 1718v5M303.5 1948v5M310.5 1718v5M310.5 1948v5M317.5 1718v5M317.5 1948v5M324.5 1718v5M324.5 1948v5M331.5 1718v5M331.5 1948v5M338.5 1718v5M338.5 1948v5M345.5 1718v5M345.5 1948v5M352.5 1718v5M352.5 1948v5M359.5 1718v5M359.5 1948v5M366.5 1718v5M366.5 1948v5M8 1733.5h5M377 1733.5h5M8 1740.5h5M377 1740.5h5M8 1747.5h5M377 1747.5h5M8 1754.5h5M377 1754.5h5M8 1761.5h5M377 1761.5h5M8 1768.5h5M377 1768.5h5M8 1775.5h5M377 1775.5h5M8 1782.5h5M377 1782.5h5M8 1789.5h5M377 1789.5h5M8 1796.5h5M377 1796.5h5M8 1803.5h5M377 1803.5h5M8 1810.5h5M377 1810.5h5M8 1817.5h5M377 1817.5h5M8 1824.5h5M377 1824.5h5M8 1831.5h5M377 1831.5h5M8 1838.5h5M377 1838.5h5M8 1845.5h5M377 1845.5h5M8 1852.5h5M377 1852.5h5M8 1859.5h5M377 1859.5h5M8 1866.5h5M377 1866.5h5M8 1873.5h5M377 1873.5h5M8 1880.5h5M377 1880.5h5M8 1887.5h5M377 1887.5h5M8 1894.5h5M377 1894.5h5M8 1901.5h5M377 1901.5h5M8 1908.5h5M377 1908.5h5M8 1915.5h5M377 1915.5h5M8 1922.5h5M377 1922.5h5M8 1929.5h5M377 1929.5h5M8 1936.5h5M377 1936.5h5" fill="none" stroke="#CFC5B9" stroke-width="1" stroke-linejoin="round"/>
 <path d="M5.5 1720.5H15.5M10.5 1715.5V1725.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
@@ -298,12 +300,13 @@
 <path d="M374.5 1720.5H384.5M379.5 1715.5V1725.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
 <path d="M374.5 1950.5H384.5M379.5 1945.5V1955.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="161.2" y="1840.2">야적장 사진</tspan></text>
 </g>
 <text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="1987.1">야적장</tspan></text>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="2012.9">[000]㎡</tspan></text>
-<g id="사진 자리 상차 장비">
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="2012.9">신창면 가내길 295</tspan></text>
+<g id="사진 자리 흄관">
 <rect x="20.5" y="2050.5" width="168.0" height="180.0" fill="#EBE2D7" stroke="#D2C9BE" stroke-width="1"/>
+<image href="/assets/m-yard-2.jpg" x="20" y="2050" width="168" height="180" preserveAspectRatio="xMidYMid slice"><title>고려환경산업 흄관 사진</title></image>
+<rect x="20.5" y="2050.5" width="167.0" height="179.0" fill="none" stroke="#282828" stroke-width="0.6"/>
 <g id="눈금 테두리 3">
 <path d="M44.5 2058v5M44.5 2218v5M51.5 2058v5M51.5 2218v5M58.5 2058v5M58.5 2218v5M65.5 2058v5M65.5 2218v5M72.5 2058v5M72.5 2218v5M79.5 2058v5M79.5 2218v5M86.5 2058v5M86.5 2218v5M93.5 2058v5M93.5 2218v5M100.5 2058v5M100.5 2218v5M107.5 2058v5M107.5 2218v5M114.5 2058v5M114.5 2218v5M121.5 2058v5M121.5 2218v5M128.5 2058v5M128.5 2218v5M135.5 2058v5M135.5 2218v5M142.5 2058v5M142.5 2218v5M149.5 2058v5M149.5 2218v5M156.5 2058v5M156.5 2218v5M163.5 2058v5M163.5 2218v5M28 2073.5h5M176 2073.5h5M28 2080.5h5M176 2080.5h5M28 2087.5h5M176 2087.5h5M28 2094.5h5M176 2094.5h5M28 2101.5h5M176 2101.5h5M28 2108.5h5M176 2108.5h5M28 2115.5h5M176 2115.5h5M28 2122.5h5M176 2122.5h5M28 2129.5h5M176 2129.5h5M28 2136.5h5M176 2136.5h5M28 2143.5h5M176 2143.5h5M28 2150.5h5M176 2150.5h5M28 2157.5h5M176 2157.5h5M28 2164.5h5M176 2164.5h5M28 2171.5h5M176 2171.5h5M28 2178.5h5M176 2178.5h5M28 2185.5h5M176 2185.5h5M28 2192.5h5M176 2192.5h5M28 2199.5h5M176 2199.5h5M28 2206.5h5M176 2206.5h5" fill="none" stroke="#CFC5B9" stroke-width="1" stroke-linejoin="round"/>
 <path d="M25.5 2060.5H35.5M30.5 2055.5V2065.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
@@ -311,12 +314,13 @@
 <path d="M173.5 2060.5H183.5M178.5 2055.5V2065.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
 <path d="M173.5 2220.5H183.5M178.5 2215.5V2225.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="62.6" y="2145.2">상차 장비 사진</tspan></text>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2257.1">상차 장비</tspan></text>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="2282.9">[장비명]</tspan></text>
-<g id="사진 자리 운반 차량">
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="20.0" y="2257.1">흄관</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="20.0" y="2280.6">종류와 호칭별 보관</tspan></text>
+<g id="사진 자리 PE방호벽">
 <rect x="202.5" y="2050.5" width="168.0" height="180.0" fill="#EBE2D7" stroke="#D2C9BE" stroke-width="1"/>
+<image href="/assets/m-yard-3.jpg" x="202" y="2050" width="168" height="180" preserveAspectRatio="xMidYMid slice"><title>고려환경산업 PE방호벽 사진</title></image>
+<rect x="202.5" y="2050.5" width="167.0" height="179.0" fill="none" stroke="#282828" stroke-width="0.6"/>
 <g id="눈금 테두리 4">
 <path d="M226.5 2058v5M226.5 2218v5M233.5 2058v5M233.5 2218v5M240.5 2058v5M240.5 2218v5M247.5 2058v5M247.5 2218v5M254.5 2058v5M254.5 2218v5M261.5 2058v5M261.5 2218v5M268.5 2058v5M268.5 2218v5M275.5 2058v5M275.5 2218v5M282.5 2058v5M282.5 2218v5M289.5 2058v5M289.5 2218v5M296.5 2058v5M296.5 2218v5M303.5 2058v5M303.5 2218v5M310.5 2058v5M310.5 2218v5M317.5 2058v5M317.5 2218v5M324.5 2058v5M324.5 2218v5M331.5 2058v5M331.5 2218v5M338.5 2058v5M338.5 2218v5M345.5 2058v5M345.5 2218v5M210 2073.5h5M358 2073.5h5M210 2080.5h5M358 2080.5h5M210 2087.5h5M358 2087.5h5M210 2094.5h5M358 2094.5h5M210 2101.5h5M358 2101.5h5M210 2108.5h5M358 2108.5h5M210 2115.5h5M358 2115.5h5M210 2122.5h5M358 2122.5h5M210 2129.5h5M358 2129.5h5M210 2136.5h5M358 2136.5h5M210 2143.5h5M358 2143.5h5M210 2150.5h5M358 2150.5h5M210 2157.5h5M358 2157.5h5M210 2164.5h5M358 2164.5h5M210 2171.5h5M358 2171.5h5M210 2178.5h5M358 2178.5h5M210 2185.5h5M358 2185.5h5M210 2192.5h5M358 2192.5h5M210 2199.5h5M358 2199.5h5M210 2206.5h5M358 2206.5h5" fill="none" stroke="#CFC5B9" stroke-width="1" stroke-linejoin="round"/>
 <path d="M207.5 2060.5H217.5M212.5 2055.5V2065.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
@@ -324,10 +328,9 @@
 <path d="M355.5 2060.5H365.5M360.5 2055.5V2065.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
 <path d="M355.5 2220.5H365.5M360.5 2215.5V2225.5" fill="none" stroke="#282828" stroke-width="0.8" stroke-linejoin="round"/>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="14" font-weight="500" letter-spacing="-0.02em"><tspan x="244.6" y="2145.2">운반 차량 사진</tspan></text>
 </g>
-<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="202.0" y="2257.1">운반 차량</tspan></text>
-<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="18" font-weight="600" letter-spacing="-0.02em"><tspan x="202.0" y="2282.9">[차량 규격]</tspan></text>
+<text fill="#5C554E" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="13" font-weight="500" letter-spacing="-0.02em"><tspan x="202.0" y="2257.1">PE방호벽</tspan></text>
+<text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="16" font-weight="600" letter-spacing="-0.02em"><tspan x="202.0" y="2280.6">색상과 형태별 보관</tspan></text>
 </g>
 <g id="오시는 길">
 <text fill="#282828" xml:space="preserve" style="white-space: pre" font-family="Noto Sans KR" font-size="34" font-weight="600" letter-spacing="-0.045em"><tspan x="20.0" y="2389.4">오시는 길</tspan></text>
